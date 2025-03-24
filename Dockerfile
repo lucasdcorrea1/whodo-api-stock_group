@@ -7,8 +7,8 @@ WORKDIR /app
 # COPY go.mod go.sum ./
 
 # Copia todo o código-fonte e compila a aplicação
-COPY code-crafterrs-api-common ./code-crafterrs-api-common
-COPY code-crafterrs-api-stock_group/ ./
+COPY whodo-api-common ./whodo-api-common
+COPY whodo-api-stock_group/ ./
 # COPY go.work .
 
 RUN go mod download
