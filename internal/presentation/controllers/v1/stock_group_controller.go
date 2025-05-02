@@ -20,5 +20,6 @@ func RegisterStockGroupRoutes(router *gin.Engine, orderUseCase *usecases.StockGr
 		api.DELETE("/stockgroup/:id", handler.DeleteStockGroup)
 		api.GET("/stockgroup/:id", handler.GetStockGroupByID)
 		api.GET("/stockgroup", handler.GetAllStockGroups)
+		api.GET("/api/v1/stockgroup/critical", handler.GetCriticalStockGroups)
 	}
 }

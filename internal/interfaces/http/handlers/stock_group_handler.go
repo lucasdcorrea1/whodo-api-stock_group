@@ -119,3 +119,12 @@ func (h *StockGroupHandler) DeleteStockGroup(c *gin.Context) {
 
 	c.JSON(http.StatusOK, gin.H{"message": "Grupo de estoque deletado com sucesso"})
 }
+
+func (h *StockGroupHandler) GetCriticalStockGroups(c *gin.Context) {
+	groups, err := h.UseCase.GetCriticalStockGroups()
+	if err != nil {
+		c.JSON(http.StatusInternalServerError, gin.H{"error": err.Error()})
+		return
+	}
+	c.JSON(http.StatusOK, groups)
+}

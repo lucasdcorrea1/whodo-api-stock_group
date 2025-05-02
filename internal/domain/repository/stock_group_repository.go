@@ -8,6 +8,7 @@ import (
 type StockGroupRepository interface {
 	Create(group *models.StockGroup) error
 	FindAll() ([]models.StockGroup, error)
+	FindCriticalStockGroups() ([]models.StockGroup, error)
 	FindById(id uint) (*models.StockGroup, error)
 	FindByIdentifier(identifier string) (*models.StockGroup, error)
 	FindByAttributes(category, color, size string) (*models.StockGroup, error)

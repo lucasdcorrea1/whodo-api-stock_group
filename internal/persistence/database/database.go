@@ -6,15 +6,20 @@ import (
 
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"
+	"gorm.io/gorm/logger" // Importe o pacote logger
 )
 
 var db *gorm.DB
 
 func InitDB() {
-
 	dsn := app.GetDSNDatabase()
 	var err error
-	db, err = gorm.Open(mysql.Open(dsn), &gorm.Config{})
+
+	// Ative o logger para mostrar as queries SQL no console
+	db, err = gorm.Open(mysql.Open(dsn), &gorm.Config{
+		Logger: logger.Default.LogMode(logger.Info), // Mostra todas as queries
+	})
+
 	if err != nil {
 		log.Fatalf("Failed to connect to database: %v", err)
 	}

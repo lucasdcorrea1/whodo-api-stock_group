@@ -6,6 +6,7 @@ CREATE TABLE `stock_groups` (
   `color` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
   `size` varchar(255) COLLATE utf8mb4_unicode_ci NOT NULL,
   `stock_value` decimal(10,2) NOT NULL DEFAULT '0.00',
+  `minimum_stock` int NOT NULL DEFAULT 0,  -- <--- ADICIONADO
   `created_at` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
   `updated_at` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`),

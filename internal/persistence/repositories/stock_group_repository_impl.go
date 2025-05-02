@@ -17,8 +17,8 @@ func NewStockGroupRepository() repository.StockGroupRepository {
 }
 
 func (r *StockGroupRepositoryImpl) Create(group *models.StockGroup) error {
-	db := database.GetDB()
-	return db.Create(group).Error
+	db := database.GetDB().Debug() // Ative o debug para ver a query
+	return db.Select("name", "identifier", "category", "color", "size", "stock_value", "minimum_stock").Create(group).Error
 }
 
 func (r *StockGroupRepositoryImpl) FindAll() ([]models.StockGroup, error) {
@@ -63,6 +63,15 @@ func (r *StockGroupRepositoryImpl) FindByAttributes(category, color, size string
 		return nil, err
 	}
 	return &group, nil
+}
+
+func (r *StockGroupRepositoryImpl) FindCriticalStockGroups() ([]models.StockGroup, error) {
+	db := database.GetDB()
+	var groups []models.StockGroup
+	err := db.
+		Where("stock_value < minimum_stock"). // Filtra grupos com estoque abaixo do mínimo
+		Find(&groups).Error
+	return groups, err
 }
 
 // func (repo *StockGroupRepositoryImpl) UpsertProducts(products []models.Product) error {

@@ -38,3 +38,7 @@ func (uc *StockGroupUseCase) UpdateStockGroup(group *models.StockGroup) error {
 func (uc *StockGroupUseCase) DeleteStockGroup(id uint) error {
 	return uc.Repo.Delete(id)
 }
+
+func (uc *StockGroupUseCase) GetCriticalStockGroups() ([]models.StockGroup, error) {
+	return uc.Repo.FindCriticalStockGroups()
+}
