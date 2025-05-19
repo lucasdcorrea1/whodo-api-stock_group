@@ -1,1 +1,1 @@
-web: ./bin/GoModuleStockGroup
+web: ./bin/gitlab.com/whodo-projects/saas/whodo-api-stock_group

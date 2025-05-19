@@ -7,11 +7,11 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	"GoModuleStockGroup/internal/application/usecases"
-	"GoModuleStockGroup/internal/domain/models"
-	"GoModuleStockGroup/internal/persistence/repositories"
-	// "GoModuleStockGroup/internal/infrastructure/repositories"
-	// "GoModuleStockGroup/internal/utils"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/application/usecases"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/persistence/repositories"
+	// "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/infrastructure/repositories"
+	// "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/utils"
 )
 
 type StockMovementHandler struct {

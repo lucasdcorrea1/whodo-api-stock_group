@@ -1,8 +1,8 @@
 package usecases
 
 import (
-	"GoModuleStockGroup/internal/domain/models"
-	"GoModuleStockGroup/internal/domain/repository"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/repository"
 )
 
 type StockGroupUseCase struct {

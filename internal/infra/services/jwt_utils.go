@@ -3,7 +3,7 @@ package services
 import (
 	"errors"
 
-	"GoModuleStockGroup/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
 
 	"github.com/gin-gonic/gin"
 )

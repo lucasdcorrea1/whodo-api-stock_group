@@ -4,14 +4,14 @@ import (
 	"log"
 	"net/http"
 
-	"GoModuleStockGroup/internal/app"
-	"GoModuleStockGroup/internal/application/usecases"
-	"GoModuleStockGroup/internal/interfaces/http/handlers/websocket/hub"
-	"GoModuleStockGroup/internal/persistence/database"
-	"GoModuleStockGroup/internal/persistence/repositories"
-	v1 "GoModuleStockGroup/internal/presentation/controllers/v1"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/app"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/application/usecases"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/interfaces/http/handlers/websocket/hub"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/persistence/database"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/persistence/repositories"
+	v1 "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/presentation/controllers/v1"
 
-	_ "GoModuleStockGroup/docs" // Documentação gerada pelo swag
+	_ "gitlab.com/whodo-projects/saas/whodo-api-stock_group/docs" // Documentação gerada pelo swag
 
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"

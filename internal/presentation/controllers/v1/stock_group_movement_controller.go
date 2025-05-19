@@ -1,11 +1,11 @@
 package v1
 
 import (
-	"GoModuleStockGroup/internal/application/usecases"
-	// "GoModuleStockGroup/internal/domain/models"
-	// "GoModuleStockGroup/internal/infra/services/websocketservice"
-	"GoModuleStockGroup/internal/interfaces/http/handlers"
-	"GoModuleStockGroup/internal/interfaces/http/handlers/websocket/hub"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/application/usecases"
+	// "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
+	// "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/infra/services/websocketservice"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/interfaces/http/handlers"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/interfaces/http/handlers/websocket/hub"
 
 	"github.com/gin-gonic/gin"
 )

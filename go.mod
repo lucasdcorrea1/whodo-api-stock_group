@@ -1,4 +1,4 @@
-module GoModuleStockGroup
+module gitlab.com/whodo-projects/saas/whodo-api-stock_group
 
 go 1.22
 

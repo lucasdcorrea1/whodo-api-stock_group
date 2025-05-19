@@ -1,9 +1,9 @@
 package repositories
 
 import (
-	"GoModuleStockGroup/internal/domain/models"
-	"GoModuleStockGroup/internal/domain/repository"
-	"GoModuleStockGroup/internal/persistence/database"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/repository"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/persistence/database"
 
 	"gorm.io/gorm"
 )

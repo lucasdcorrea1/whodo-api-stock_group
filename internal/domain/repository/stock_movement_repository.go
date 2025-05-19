@@ -1,6 +1,6 @@
 package repository
 
-import "GoModuleStockGroup/internal/domain/models"
+import "gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
 
 type StockMovementRepository interface {
 	Create(movement *models.StockMovement) error

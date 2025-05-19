@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"GoModuleStockGroup/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
 )
 
 // StockGroupRepository define os métodos para acesso aos grupos de estoque.

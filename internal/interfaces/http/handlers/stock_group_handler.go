@@ -1,11 +1,12 @@
 package handlers
 
 import (
-	"GoModuleStockGroup/internal/application/usecases"
-	"GoModuleStockGroup/internal/domain/models"
-	"GoModuleStockGroup/internal/persistence/repositories"
 	"net/http"
 	"strconv"
+
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/application/usecases"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/domain/models"
+	"gitlab.com/whodo-projects/saas/whodo-api-stock_group/internal/persistence/repositories"
 
 	"github.com/gin-gonic/gin"
 )
